@@ -9,44 +9,31 @@
  public class VehicleDriver {
 
     public static void main(String [] args) {
-            // data for vehicle 1
-        String vehicle1Make = "Honda";
-        String vehicle1Model = "CRV";
-        int vehicle1Year = 2016;
-        double vehicle1FuelEfficiency = 28.5; // miles per gallon
-        double vehicle1FuelCapacity = 15.3;
-        double vehicle1CurrentFuel = 14.5;
-        double vehicle1TotalMileage = 5430.5;
-
+        Vehicle vehicle1 =new Vehicle("Honda", "CRV", 2016, 28.5, 15.3, 14.5, 5430.5);
+ 
         System.out.printf("%d %s %s: Total Mileage: %.1f, Fuel: %.1f/%.1f, MPG: %.1f\n",
-                        vehicle1Year,
-                        vehicle1Make,
-                        vehicle1Model,
-                        vehicle1TotalMileage,
-                        vehicle1CurrentFuel,
-                        vehicle1FuelCapacity,
-                        vehicle1FuelEfficiency
+                        vehicle1.year,
+                        vehicle1.make,
+                        vehicle1.model,
+                        vehicle1.mileage,
+                        vehicle1.currentFuel,
+                        vehicle1.capacity,
+                        vehicle1.efficiency
                         );
 
             // data for vehicle 2
-        String vehicle2Make = "Bugatti";
-        String vehicle2Model = "Chiron Super Sport";
-        int vehicle2Year = 2024;
-        double vehicle2FuelEfficiency = 8.0; 
-        double vehicle2FuelCapacity = 26.4;
-        double vehicle2CurrentFuel = 3.0;
-        double vehicle2TotalMileage = 200.5;
+        Vehicle vehicle2 = new Vehicle("Bugatti", "Chiron Super Sport", 2024, 8, 26.4, 3, 200.5);
 
          System.out.printf("%d %s %s: Total Mileage: %.1f, Fuel: %.1f/%.1f, MPG: %.1f\n",
-                        vehicle2Year,
-                        vehicle2Make,
-                        vehicle2Model,
-                        vehicle2TotalMileage,
-                        vehicle2CurrentFuel,
-                        vehicle2FuelCapacity,
-                        vehicle2FuelEfficiency
+                        vehicle2.year,
+                        vehicle2.make,
+                        vehicle2.model,
+                        vehicle2.mileage,
+                        vehicle2.currentFuel,
+                        vehicle2.capacity,
+                        vehicle2.efficiency
                         );    
-        
+        /* 
             // drive vehicle 1 150 miles
             // check that I have enough gas
         double fuelNeeded = 150 / vehicle1FuelEfficiency;
@@ -89,6 +76,6 @@
                         vehicle2FuelCapacity,
                         vehicle2FuelEfficiency
                         );            
-
+        */
     }
  }
