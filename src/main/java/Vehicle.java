@@ -56,4 +56,27 @@ public class Vehicle {
     public double getCurrentFuel() {return currentFuel;}
     public double getCapacity() {return capacity;}
     public double getEfficiency() {return efficiency;}
+
+    //Setters and or Mutator 
+    /**
+     * Drives a vechicle a certain number of miles
+     * 
+     * @param miles numbers of miles attempted to drive
+     * @return numbers of miles actually driven
+     */
+    public double drive(double miles) {
+
+        double fuelNeeded = miles / efficiency;
+        double milesTravled;
+        if (fuelNeeded > currentFuel) {
+            milesTravled = currentFuel*efficiency;
+            currentFuel = 0.0;
+        }
+        else {
+            milesTravled = miles;
+            currentFuel -= fuelNeeded;
+        }
+        mileage += milesTravled;
+        return milesTravled;
+    }
 }

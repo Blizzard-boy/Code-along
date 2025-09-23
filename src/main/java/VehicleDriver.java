@@ -20,7 +20,6 @@
                         vehicle1.getCapacity(),
                         vehicle1.getEfficiency()
                         );
-
             // data for vehicle 2
         Vehicle vehicle2 = new Vehicle("Bugatti", "Chiron Super Sport", 2024, 8, 26.4, 3, 200.5);
 
@@ -36,6 +35,12 @@
                         vehicle2.getCapacity(),
                         vehicle2.getEfficiency()
                         );    
+
+        double milesDriven = vehicle1.drive(150); 
+        System.out.printf("Drove %.1f miles\n", milesDriven);
+
+
+
         /* 
             // drive vehicle 1 150 miles
             // check that I have enough gas
