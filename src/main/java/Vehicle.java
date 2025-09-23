@@ -7,25 +7,25 @@
 
 public class Vehicle {  
         // Make 
-    public String make;
+    private String make;
 
         // Model
-    public String model;
+    private String model;
 
         // Year
-    public int year;
+    private int year;
 
         // Fuel Efficiency
-    public double efficiency; // miles per gallon
+    private double efficiency; // miles per gallon
 
         // Fuel Capacity
-    public  double capacity;
+    private  double capacity;
 
         // Current Fuel
-    public double currentFuel;
+    private double currentFuel;
 
         // Total Mileage
-    public double mileage;
+    private double mileage;
 
     //Constructor
     /**
@@ -48,5 +48,12 @@ public class Vehicle {
         currentFuel = ful;
         mileage = mls;
     }
-
+    //Getters
+    public String getMake() {return make;}
+    public String getModel() {return model;}
+    public int getYear() {return year;}
+    public double getMileage() {return mileage;}
+    public double getCurrentFuel() {return currentFuel;}
+    public double getCapacity() {return capacity;}
+    public double getEfficiency() {return efficiency;}
 }
